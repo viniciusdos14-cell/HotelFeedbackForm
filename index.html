@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulário de Feedback do Hotel</title>
+  </head>
+  <body>
+    <header>
+      <h1>Formulário de Feedback do Hotel</h1>
+      <p>
+        Obrigado por se hospedar conosco. Por favor, deixe seu feedback sobre a sua recente estadia.
+      </p>
+    </header>
+    <main>
+      <form method="POST" action="https://hotel-feedback.freecodecamp.org">
+        <fieldset>
+          <legend>Informações Pessoais</legend>
+          <label for="full-name">Nome (obrigatório):</label>
+          <input type="text" id="full-name" name="name" placeholder="ex.: João Silva" required size="20">
+
+          <label for="email">Endereço de e-mail (obrigatório):</label>
+          <input
+            placeholder="exemplo@email.com"
+            required
+            id="email"
+            type="email"
+            name="email"
+            size="20"
+          />
+          <label for="age">Idade (opcional):</label>
+          <input type="number" name="age" id="age" min="3" max="100" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Foi sua primeira vez em nosso hotel?</legend>
+          <input id="yes-option" type="radio" name="hotel-stay" />
+          <label for="yes-option">Sim</label>
+          <input id="no-option" type="radio" name="hotel-stay" />
+          <label for="no-option">Não</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>
+            Por que você escolheu se hospedar em nosso hotel? (Marque todas as opções que se aplicam)
+          </legend>
+
+          <input type="checkbox" id="ads" name="ads" value="ads" />
+          <label for="ads">Anúncios em redes sociais</label>
+
+          <input
+            type="checkbox"
+            id="recommendation"
+            name="recommendation"
+            value="recommendation"
+          />
+          <label for="recommendation">Recomendação pessoal</label>
+          
+          <input type="checkbox" id="location" name="location" value="location" />
+          <label for="location">Localização</label>
+
+          <input
+            checked
+            type="checkbox"
+            id="reputation"
+            name="reputation"
+            value="reputation"
+          />
+          <label for="reputation">Reputação</label>
+          
+          <input type="checkbox" id="price" name="price" value="price" />
+          <label for="price">Preço</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Avaliações</legend>
+
+          <label for="service">Como foi o atendimento?</label>
+          <select name="service" id="service">
+            <option value="poor">Ruim</option>
+            <option value="satisfactory">Satisfatório</option>
+            <option value="good">Bom</option>
+            <option value="very-good">Muito bom</option>
+            <option selected value="excellent">Excelente</option>
+          </select>
+
+          <label for="food">Como foi a comida?</label>
+          <select name="food" id="food">
+            <option value="poor">Ruim</option>
+            <option value="satisfactory">Satisfatória</option>
+            <option value="good">Boa</option>
+            <option value="very-good">Muito boa</option>
+            <option selected value="excellent">Excelente</option>
+          </select>
+        </fieldset>
+
+        <label for="comments">Outros comentários?</label>
+        <textarea cols="30" rows="10" name="comments" id="comments"></textarea>
+      </form>
+    </main>
+  </body>
+</html>
